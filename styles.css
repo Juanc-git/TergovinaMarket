@@ -1,0 +1,599 @@
+/* =========================================
+   NOVASHOP - ESTILOS GENERALES
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f7fb;
+    color: #263238;
+    line-height: 1.6;
+}
+
+button,
+input,
+textarea {
+    font: inherit;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* Accesibilidad: navegación con teclado */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #ff9800;
+    outline-offset: 3px;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+header {
+    background: linear-gradient(135deg, #172554, #2563eb);
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 1rem;
+    margin-bottom: 20px;
+    color: #dbeafe;
+}
+
+/* =========================================
+   NAVEGACION
+========================================= */
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    font-weight: 500;
+    padding: 10px 15px;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* =========================================
+   SECCIONES GENERALES
+========================================= */
+
+main {
+    width: 100%;
+}
+
+section {
+    width: 90%;
+    max-width: 1200px;
+    margin: 45px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+section h2 {
+    text-align: center;
+    font-size: 2rem;
+    color: #172554;
+    margin-bottom: 25px;
+}
+
+/* =========================================
+   INICIO
+========================================= */
+
+#inicio {
+    background: linear-gradient(135deg, #dbeafe, #eff6ff);
+    text-align: center;
+    padding: 75px 30px;
+}
+
+#inicio h2 {
+    font-size: 2.4rem;
+    margin-bottom: 15px;
+}
+
+#inicio p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+#inicio a {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+#inicio a:hover {
+    background-color: #1d4ed8;
+}
+
+/* =========================================
+   PRODUCTOS - FLEXBOX
+========================================= */
+
+#contenedor-productos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.producto-card {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 230px;
+    max-width: 280px;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.producto-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12);
+}
+
+.producto-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: contain;
+    padding: 15px;
+    background-color: #f8fafc;
+}
+
+.producto-info {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    padding: 20px;
+}
+
+.producto-info h3 {
+    font-size: 1.05rem;
+    margin-bottom: 10px;
+}
+
+.producto-precio {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #2563eb;
+    margin-top: auto;
+    margin-bottom: 15px;
+}
+
+.producto-card button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2563eb;
+    color: white;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.producto-card button:hover {
+    background-color: #1d4ed8;
+}
+
+/* =========================================
+   RESEÑAS - CSS GRID
+========================================= */
+
+.contenedor-resenas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.contenedor-resenas article {
+    background-color: #eff6ff;
+    padding: 25px;
+    border-radius: 12px;
+    border-left: 4px solid #2563eb;
+}
+
+.contenedor-resenas h3 {
+    color: #172554;
+    margin-bottom: 12px;
+}
+
+.contenedor-resenas p {
+    color: #475569;
+}
+
+/* =========================================
+   CARRITO
+========================================= */
+
+#carrito {
+    background-color: #f8fafc;
+}
+
+#carrito > p {
+    text-align: center;
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+#contador-carrito {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+#lista-carrito {
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+#lista-carrito > p {
+    text-align: center;
+    color: #64748b;
+}
+
+.carrito-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+    margin-bottom: 15px;
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+.carrito-item h3 {
+    font-size: 1rem;
+}
+
+.carrito-controles {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.carrito-controles button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+.carrito-controles button:hover {
+    background-color: #1d4ed8;
+}
+
+.carrito-controles .eliminar {
+    background-color: #dc2626;
+}
+
+.carrito-controles .eliminar:hover {
+    background-color: #b91c1c;
+}
+
+#total-carrito {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #2563eb;
+}
+
+/* =========================================
+   CONTACTO
+========================================= */
+
+#contacto {
+    background: linear-gradient(135deg, #ffffff, #eff6ff);
+}
+
+#formulario-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+#formulario-contacto label {
+    font-weight: 600;
+    color: #334155;
+}
+
+#formulario-contacto input,
+#formulario-contacto textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background-color: white;
+}
+
+#formulario-contacto textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+#formulario-contacto button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 14px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+#formulario-contacto button:hover {
+    background-color: #1d4ed8;
+}
+
+#mensaje-formulario {
+    text-align: center;
+    font-weight: 500;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 50px;
+}
+
+/* =========================================
+   RESPONSIVE - TABLETS
+========================================= */
+
+@media (max-width: 900px) {
+
+    .contenedor-resenas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    section {
+        width: 94%;
+        padding: 25px;
+    }
+
+    #inicio {
+        padding: 55px 25px;
+    }
+}
+
+/* =========================================
+   RESPONSIVE - CELULARES
+========================================= */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    nav ul {
+        gap: 5px;
+    }
+
+    nav a {
+        padding: 8px 10px;
+        font-size: 0.9rem;
+    }
+
+    section {
+        width: 95%;
+        padding: 20px;
+        margin: 25px auto;
+    }
+
+    section h2 {
+        font-size: 1.6rem;
+    }
+
+    #inicio {
+        padding: 45px 20px;
+    }
+
+    #inicio h2 {
+        font-size: 1.9rem;
+    }
+
+    .producto-card {
+        flex-basis: 100%;
+        max-width: 100%;
+    }
+
+    .contenedor-resenas {
+        grid-template-columns: 1fr;
+    }
+
+    .carrito-item {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .carrito-controles {
+        justify-content: center;
+    }
+
+    #contacto {
+        padding: 20px 15px;
+    }
+
+    #formulario-contacto {
+        width: 100%;
+    }
+
+    #formulario-contacto input,
+    #formulario-contacto textarea {
+        font-size: 16px;
+    }
+
+    footer {
+        padding: 25px 15px;
+        font-size: 0.9rem;
+    }
+}
+
+/* Accesibilidad: respetar preferencias de movimiento */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+
+/* =========================================
+   PAGINA DE PRODUCTOS
+========================================= */
+
+.descripcion-productos {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 30px;
+    font-size: 1.05rem;
+}
+
+/* Resaltar la página actual */
+
+nav a[aria-current="page"] {
+    background-color: rgba(255, 255, 255, 0.25);
+    font-weight: 700;
+}
+
+/* =========================================
+   PAGINA DEL CARRITO
+========================================= */
+
+.carrito-acciones {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.boton-volver {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.boton-volver:hover {
+    background-color: #1d4ed8;
+}
+
+.boton-volver:focus-visible {
+    outline: 3px solid #ff9800;
+    outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+
+    .carrito-acciones {
+        width: 100%;
+    }
+
+    .boton-volver {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* =========================================
+   PAGINA DE CONTACTO
+========================================= */
+
+.descripcion-contacto {
+    text-align: center;
+    color: #64748b;
+    max-width: 600px;
+    margin: 0 auto 30px;
+    font-size: 1.05rem;
+}
+
+#formulario-contacto button:disabled {
+    background-color: #94a3b8;
+    cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+
+    .descripcion-contacto {
+        font-size: 0.95rem;
+        margin-bottom: 20px;
+    }
+}
+
+.aviso-resenas {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 0.85rem;
+    color: #64748b;
+}
+
+}

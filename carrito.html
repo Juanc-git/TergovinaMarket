@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Revisá y administrá tu carrito de compras en TergovinaMarket.">
+
+    <title>Carrito | TergovinaMarket</title>
+
+    <!-- Google Fonts -->
+    https://fonts.googleapis.com
+    https://fonts.gstatic.com
+
+    https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap
+
+    <!-- Estilos CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+
+        <h1>TergovinaMarket</h1>
+        <p>Tu tienda online de confianza</p>
+
+        <!-- NAVEGACIÓN -->
+       <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="index.html#resenas">Reseñas</a></li>
+                <li>
+                    <a href="carrito.html" aria-current="page">Carrito</a>
+                </li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <section id="carrito">
+
+            <h2>Mi carrito de compras</h2>
+
+            <p>
+                Productos en el carrito:
+                <span id="contador-carrito" aria-live="polite">0</span>
+            </p>
+
+            <!-- JavaScript mostrará aquí los productos -->
+            <div id="lista-carrito">
+                <p>Tu carrito está vacío.</p>
+            </div>
+
+            <!-- TOTAL DE COMPRA -->
+            <p>
+                Total: $<span id="total-carrito">0.00</span>
+            </p>
+
+            <!-- VOLVER A PRODUCTOS -->
+            <div class="carrito-acciones">
+                <a href="productos.html" class="boton-volver">
+                    Seguir comprando
+                </a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>
+            &copy; 2026 TergovinaMarket.
+            Todos los derechos reservados.
+        </p>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
